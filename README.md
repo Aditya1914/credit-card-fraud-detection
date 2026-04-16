@@ -2,7 +2,7 @@
 
 An end-to-end machine learning pipeline for detecting fraudulent credit card transactions, built to handle extreme class imbalance (only 0.17% of transactions are fraud).
 
-**[Live Demo](https://credit-card-fraud-detection-kebatmr5hk8lkhkk7iwd3e.streamlit.app/)**
+**[Link](https://credit-card-fraud-detection-kebatmr5hk8lkhkk7iwd3e.streamlit.app/)**
 
 ## The Problem
 
