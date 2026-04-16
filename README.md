@@ -2,6 +2,8 @@
 
 An end-to-end machine learning pipeline for detecting fraudulent credit card transactions, built to handle extreme class imbalance (only 0.17% of transactions are fraud).
 
+**[Live Demo](https://credit-card-fraud-detection-kebatmr5hk8lkhkk7iwd3e.streamlit.app/)**
+
 ## The Problem
 
 Credit card fraud costs the global economy **$32+ billion annually**. The challenge isn't building a model — it's building one that works when 99.83% of transactions are legitimate. A naive model that always predicts "not fraud" achieves 99.83% accuracy but catches zero fraud.
