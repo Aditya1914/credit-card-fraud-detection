@@ -169,6 +169,11 @@ def main():
             batch_df = pd.read_csv(uploaded_file)
             st.write(f"Loaded {len(batch_df):,} transactions")
 
+            if 'Amount' in batch_df.columns and 'Amount_scaled' not in batch_df.columns:
+                batch_df['Amount_scaled'] = (batch_df['Amount'] - 88.35) / 250.12
+            if 'Time' in batch_df.columns and 'Time_scaled' not in batch_df.columns:
+                batch_df['Time_scaled'] = (batch_df['Time'] - 94813.86) / 47488.15
+
             required_cols = feature_cols
             missing_cols = [c for c in required_cols if c not in batch_df.columns]
 
@@ -191,7 +196,7 @@ def main():
                     batch_df[['fraud_probability', 'prediction']].sort_values(
                         'fraud_probability', ascending=False
                     ),
-                    use_container_width=True
+                    width='stretch'
                 )
 
                 csv = batch_df.to_csv(index=False)
